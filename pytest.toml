@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+
+[pytest]
+testpaths = ["apps/server/tests"]
+pythonpath = ["apps/server"]
+addopts = ["--import-mode=importlib"]
+strict = true
+filterwarnings = ["error"]

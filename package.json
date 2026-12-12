@@ -11,8 +11,10 @@
     }
   },
   "scripts": {
+    "dev:server": "uv run --directory apps/server --locked python -m bield",
+    "test:server": "uv run --directory apps/server --locked python -m pytest",
     "check": "biome check --error-on-warnings . && pnpm run check:server",
-    "check:server": "uv run --directory apps/server --locked ruff check . && uv run --directory apps/server --locked ruff format --check . && pyright --project apps/server --warnings",
+    "check:server": "uv run --directory apps/server --locked ruff check . && uv run --directory apps/server --locked ruff format --check . && pyright --project apps/server --warnings && pnpm run test:server",
     "format": "biome format --write . && uv run --directory apps/server --locked ruff format ."
   },
   "devDependencies": {
