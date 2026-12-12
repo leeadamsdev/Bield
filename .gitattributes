@@ -1,0 +1,44 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+
+* text=auto eol=lf
+
+# Keep script checkouts consistent across operating systems.
+*.sh   text eol=lf
+*.bash text eol=lf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Images (SVG stays text)
+*.avif binary
+*.bmp  binary
+*.gif  binary
+*.icns binary
+*.ico  binary
+*.jpeg binary
+*.jpg  binary
+*.png  binary
+*.webp binary
+
+# Audio and video
+*.aac  binary
+*.flac binary
+*.m4a  binary
+*.mov  binary
+*.mp3  binary
+*.mp4  binary
+*.ogg  binary
+*.opus binary
+*.wav  binary
+*.webm binary
+
+# Fonts
+*.otf   binary
+*.ttf   binary
+*.woff  binary
+*.woff2 binary
+
+# Documents, archives and compiled assets
+*.pdf  binary
+*.gz   binary
+*.zip  binary
+*.wasm binary

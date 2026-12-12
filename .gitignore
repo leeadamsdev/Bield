@@ -1,0 +1,96 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+.secrets/
+
+# Private keys and signing credentials
+id_rsa
+id_ecdsa
+id_ed25519
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# JavaScript and TypeScript
+node_modules/
+*.tsbuildinfo
+.eslintcache
+
+# Builds, analysis and tests
+build/
+dist/
+.cache/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+coverage/
+.nyc_output/
+
+# Local databases and SQLite sidecars
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Keep sanitised database fixtures available to tests.
+!**/fixtures/**/*.db
+!**/fixtures/**/*.sqlite
+!**/fixtures/**/*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.tmp/
+/tmp/
+
+# Local editor state (keep shared project settings)
+.vs/
+**/.idea/workspace.xml
+**/.idea/tasks.xml
+**/.idea/shelf/
+**/.vscode/*.local.json
+.history/
+*.swp
+*.swo
+*~
+
+# Operating system metadata
+.DS_Store
+._*
+.Trash-*/
+Thumbs.db
+Desktop.ini
