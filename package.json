@@ -1,0 +1,23 @@
+{
+  "name": "bield",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@12.29.0",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.15.0",
+      "onFail": "download"
+    }
+  },
+  "scripts": {
+    "check": "biome check --error-on-warnings . && pnpm run check:server",
+    "check:server": "uv run --directory apps/server --locked ruff check . && uv run --directory apps/server --locked ruff format --check . && pyright --project apps/server --warnings",
+    "format": "biome format --write . && uv run --directory apps/server --locked ruff format ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "pyright": "1.1.414",
+    "typescript": "7.0.2"
+  }
+}
